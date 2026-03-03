@@ -1,4 +1,4 @@
-# Zevia Backend
+# Zevia 
 
 A Laravel-based backend application integrated with Firebase Firestore for managing vendor services, bookings, payments, and administrative operations.
 
