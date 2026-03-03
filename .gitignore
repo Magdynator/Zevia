@@ -1,0 +1,242 @@
+# Laravel Framework
+/.phpunit.cache
+/.phpunit.result.cache
+/phpunit.xml
+Homestead.json
+Homestead.yaml
+auth.json
+/.fleet
+/.idea
+/.nova
+/.vscode
+/.zed
+
+# Dependencies
+/node_modules
+/vendor
+
+# Environment Files
+.env
+.env.backup
+.env.production
+.env.local
+.env.*.local
+*.env
+
+# Firebase Service Account Credentials
+# NEVER commit Firebase service account JSON files
+/storage/firebase/*.json
+/storage/firebase/firebase.json
+/app/firebaase/*.json
+/app/firebaase/firebase.json
+**/firebase.json
+**/*-firebase-adminsdk-*.json
+
+# Storage & Logs
+/storage/*.key
+/storage/pail
+/storage/logs/*.log
+/storage/framework/cache/*
+/storage/framework/sessions/*
+/storage/framework/testing/*
+/storage/framework/views/*
+!/storage/framework/cache/.gitignore
+!/storage/framework/sessions/.gitignore
+!/storage/framework/testing/.gitignore
+!/storage/framework/views/.gitignore
+!/storage/app/.gitignore
+!/storage/app/public/.gitignore
+
+# Compiled Assets
+/public/build
+/public/hot
+/public/storage
+/public/mix-manifest.json
+/public/vite-manifest.json
+
+# Bootstrap Cache
+/bootstrap/cache/*
+!/bootstrap/cache/.gitignore
+
+# Testing
+/.phpunit.cache
+/phpunit.xml
+/.phpunit.result.cache
+
+# IDE & Editor Files
+## PhpStorm
+/.idea
+*.iml
+*.iws
+*.ipr
+
+## VSCode
+/.vscode
+*.code-workspace
+
+## Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+## Vim
+*.swp
+*.swo
+*~
+
+## Emacs
+*~
+\#*\#
+/.emacs.desktop
+/.emacs.desktop.lock
+*.elc
+auto-save-list
+tramp
+.\#*
+
+## Fleet
+/.fleet
+
+## Zed
+/.zed
+
+## PHP Actor
+.phpactor.json
+.phpactor/cache
+
+## Nova
+/.nova
+
+# Operating System Files
+## macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+._*
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+.AppleDB
+.AppleDesktop
+Network Trash Folder
+Temporary Items
+.apdisk
+
+## Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+*.stackdump
+[Dd]esktop.ini
+$RECYCLE.BIN/
+*.cab
+*.msi
+*.msix
+*.msm
+*.msp
+*.lnk
+
+## Linux
+*~
+.fuse_hidden*
+.directory
+.Trash-*
+.nfs*
+
+# Package Manager Files
+## Composer
+composer.phar
+/vendor/
+
+## NPM
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+.npm
+.eslintcache
+.node_repl_history
+*.tgz
+.yarn-integrity
+.pnp.*
+.yarn/cache
+.yarn/unplugged
+.yarn/build-state.yml
+.yarn/install-state.gz
+
+# Build & Distribution
+/dist
+/build
+*.min.js
+*.min.css
+
+# Temporary Files
+*.tmp
+*.temp
+*.bak
+*.backup
+*.old
+*.orig
+*.save
+*.swp
+*.swo
+*~
+
+# Debug & Profiling
+*.prof
+*.cache
+xdebug.log
+xdebug.trace
+
+# Laravel Specific
+/storage/app/public/*
+!/storage/app/public/.gitignore
+/storage/framework/cache/data/*
+!/storage/framework/cache/data/.gitignore
+/storage/framework/sessions/*
+!/storage/framework/sessions/.gitignore
+/storage/framework/testing/*
+!/storage/framework/testing/.gitignore
+/storage/framework/views/*
+!/storage/framework/views/.gitignore
+
+# Database
+*.sqlite
+*.sqlite3
+*.db
+*.sql
+
+# Coverage Reports
+/coverage
+/.nyc_output
+htmlcov/
+.coverage
+.coverage.*
+coverage.xml
+*.cover
+.hypothesis/
+.pytest_cache/
+
+# Miscellaneous
+*.log
+*.pid
+*.seed
+*.pid.lock
+.cache
+.parcel-cache
+.next
+out
+.nuxt
+dist
+.cache
+.vercel
+.serverless
+.fusebox/
+.dynamodb/
+.tern-port
+.vscode-test
